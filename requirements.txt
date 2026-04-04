@@ -1,3 +1,9 @@
 fastapi
 uvicorn
 pydantic
+xgboost
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
